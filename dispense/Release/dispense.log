@@ -1,0 +1,12 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information.
+  stdafx.cpp
+  dispense.cpp
+d:\exploits&scripts\atm\dispenseapp-project - clean\dispense\dispense.cpp(14): warning C4005: 'EXIT_FAILURE': macro redefinition
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdlib.h(48): note: see previous definition of 'EXIT_FAILURE'
+d:\exploits&scripts\atm\dispenseapp-project - clean\dispense\dispense.cpp(82): warning C4101: 'WFSVERSIONWfsVersion': unreferenced local variable
+d:\exploits&scripts\atm\dispenseapp-project - clean\dispense\dispense.cpp(153): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(340): note: see declaration of 'strncpy'
+  Generating code
+  All 447 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  dispense.vcxproj -> D:\Exploits&Scripts\ATM\DispenseApp-Project - clean\Release\dispense.exe

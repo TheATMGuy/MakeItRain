@@ -1,0 +1,16 @@
+﻿  stdafx.cpp
+  dispense.cpp
+dispense.cpp(14): warning C4005: 'EXIT_FAILURE': macro redefinition
+  C:\Program Files (x86)\Windows Kits\10\Include\10.0.10240.0\ucrt\stdlib.h(48): note: see previous definition of 'EXIT_FAILURE'
+dispense.cpp(84): warning C4101: 'WFSVERSIONWfsVersion': unreferenced local variable
+dispense.cpp(187): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  C:\Program Files (x86)\Windows Kits\10\Include\10.0.10240.0\ucrt\string.h(346): note: see declaration of 'strncpy'
+dispense.obj : error LNK2001: unresolved external symbol WFSStartUp
+dispense.obj : error LNK2001: unresolved external symbol WFSOpen
+dispense.obj : error LNK2001: unresolved external symbol WFSLock
+dispense.obj : error LNK2001: unresolved external symbol WFSFreeResult
+dispense.obj : error LNK2001: unresolved external symbol WFSExecute
+dispense.obj : error LNK2001: unresolved external symbol WFSUnlock
+dispense.obj : error LNK2001: unresolved external symbol WFSClose
+dispense.obj : error LNK2001: unresolved external symbol WFSCleanUp
+X:\Exploits&Scripts\ATM\DispenseApp-Project - NZ - Copy\x64\Release\dispense.exe : fatal error LNK1120: 8 unresolved externals

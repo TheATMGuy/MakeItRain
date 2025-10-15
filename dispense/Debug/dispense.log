@@ -1,0 +1,10 @@
+﻿  dispense.cpp
+x:\exploits&scripts\atm\dispenseapp-project - nz - copy\dispense\dispense.cpp(14): warning C4005: 'EXIT_FAILURE': macro redefinition
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdlib.h(48): note: see previous definition of 'EXIT_FAILURE'
+x:\exploits&scripts\atm\dispenseapp-project - nz - copy\dispense\dispense.cpp(84): warning C4101: 'WFSVERSIONWfsVersion': unreferenced local variable
+x:\exploits&scripts\atm\dispenseapp-project - nz - copy\dispense\dispense.cpp(187): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(346): note: see declaration of 'strncpy'
+C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\Microsoft.CppBuild.targets(1193,5): warning MSB8030: The linker switch "Minimum Required Version" requires "SubSystem" to be set.  Without "SubSystem", the "Minimum Required Version" would not be passed to linker and could prevent to the output binary from running on older Operating Systems.
+dispense.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/OPT:LBR' specification
+  dispense.vcxproj -> X:\Exploits&Scripts\ATM\DispenseApp-Project - NZ - Copy\Debug\dispense.exe
+  dispense.vcxproj -> X:\Exploits&Scripts\ATM\DispenseApp-Project - NZ - Copy\Debug\dispense.pdb (Full PDB)
